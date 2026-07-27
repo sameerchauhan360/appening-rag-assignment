@@ -1,0 +1,9 @@
+python-dotenv
+fastapi
+uvicorn
+langchain-pinecone
+pinecone-client
+pypdf
+langchain
+langgraph
+langchain-openai
